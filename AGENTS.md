@@ -1,5 +1,8 @@
 # Working agreements
 
+These bind interactive sessions. If `SMITH_ID` is set you are a Smith: your clone
+is already your own, you never merge your own PR, and `bots/smith.md` applies instead.
+
 - Always use a separate Git worktree for repository work. Never make task
   changes in the primary checkout.
 - When asked to implement changes, carry the work through completion:
