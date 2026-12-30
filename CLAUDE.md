@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+Working agreements shared with other coding agents (Codex reads `AGENTS.md`):
+
+@AGENTS.md
+
 ## Project
 
 `frakworks` is the Agent Army: an autonomous bot fleet (Agent Smith / the
